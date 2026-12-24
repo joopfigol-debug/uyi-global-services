@@ -11,5 +11,5 @@ GitHub Pages 静态展示站，使用原生 HTML / CSS / JavaScript，无依赖�
 
 ## 发布
 
-仓库启用 GitHub Pages，并选择从 `main` 分支根目录发布后，网站会使用 GitHub Pages 地址。自定义域名需另行注册并配置 DNS；GitHub Pages 不提供域名购买。
+仓库已配置 GitHub Actions 发布。后续推送到 `main` 分支后，工作流会自动部署到 https://joopfigol-debug.github.io/uyi-global-services/。自定义域名需另行注册并配置 DNS；GitHub Pages 不提供域名购买。
 
